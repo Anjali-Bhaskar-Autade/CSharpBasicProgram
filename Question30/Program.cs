@@ -21,5 +21,6 @@ namespace Question30
             }
             Console.WriteLine(sum);
         }
+        //Output : 36
     }
 }

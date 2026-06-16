@@ -12,6 +12,8 @@ namespace Question2
         {
             int x = 10;
             Console.WriteLine(x++ + x++ + ++x);
+
+            // output : 34
         }
     }
 }

@@ -14,5 +14,6 @@ namespace Question29
             Console.WriteLine(x * x * x);
 
         }
+        //Output : 27
     }
 }

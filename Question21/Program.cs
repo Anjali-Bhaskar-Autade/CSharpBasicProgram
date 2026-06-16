@@ -18,5 +18,6 @@ namespace Question21
 
 
         }
+        //Output : 10,5
     }
 }

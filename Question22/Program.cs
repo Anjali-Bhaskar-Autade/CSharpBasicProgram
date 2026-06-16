@@ -19,5 +19,7 @@ namespace Question22
 
             
         }
+
+        //Output : 10
     }
 }

@@ -21,5 +21,5 @@ namespace Question9
             }
             Console.WriteLine(sum);
         }
-    }
+    } //Output : 10
 }

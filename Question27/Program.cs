@@ -15,5 +15,6 @@ namespace Question27
 
             
         }
+        //Output : 5
     }
 }

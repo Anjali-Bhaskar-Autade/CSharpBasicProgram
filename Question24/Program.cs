@@ -16,5 +16,6 @@ namespace Question24
 
             
         }
+        //Output : 8
     }
 }

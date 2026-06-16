@@ -14,5 +14,5 @@ namespace Question23
             Console.WriteLine(arr.Max());
 
         }
-    }
+    }//Output : 3
 }

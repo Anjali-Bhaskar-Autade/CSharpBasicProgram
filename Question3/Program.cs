@@ -17,5 +17,7 @@ namespace Question3
             }
             Console.WriteLine(x);
         }
+
+        //Output : 8
     }
 }

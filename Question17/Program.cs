@@ -14,5 +14,5 @@ namespace Question17
             Console.WriteLine(x >> 1);
           
         }
-    }
+    } //Output : 4
 }

@@ -13,5 +13,5 @@ namespace Question11
             string s = "CSharp";
             Console.WriteLine(s.IndexOf('a'));
         }
-    }
+    }//Output : 3
 }
